@@ -15,7 +15,7 @@ services:
       test: ["CMD-SHELL", "curl -f http://backend:8000/api/health/ || exit 1"]
       interval: 10s
       timeout: 5s
-      retries: 20
+      retries: 40
       start_period: 100s
     labels:
       - "traefik.enable=true"
